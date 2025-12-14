@@ -229,15 +229,4 @@ namespace distant.Controllers.Api
         public string ConfirmPassword { get; set; } = "";
         public string VerificationCode { get; set; } = "";
     }
-
-    public class VkAuthRequestDto
-    {
-        public string VerificationCode { get; set; } = "";
-    }
-
-    public class VkAuthCallbackDto
-    {
-        public string Code { get; set; } = "";
-        public string State { get; set; } = ""; // verification code
-    }
 }
