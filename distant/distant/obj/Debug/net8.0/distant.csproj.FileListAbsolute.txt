@@ -711,3 +711,4 @@ C:\trmp\kursach\distant\distant\obj\Debug\net8.0\distant.pdb
 C:\trmp\kursach\distant\distant\obj\Debug\net8.0\distant.genruntimeconfig.cache
 C:\trmp\kursach\distant\distant\obj\Debug\net8.0\ref\distant.dll
 C:\trmp\kursach\distant\distant\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\trmp\kursach\distant\distant\obj\Debug\net8.0\distant.sourcelink.json

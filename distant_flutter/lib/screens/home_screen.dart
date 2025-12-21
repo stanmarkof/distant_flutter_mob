@@ -8,6 +8,7 @@ import '../screens/account/profile_screen.dart';
 import '../screens/feedback_screen.dart';
 import '../screens/admin/admin_home_screen.dart';
 import '../screens/lecturer/lecturer_home_screen.dart';
+import '../screens/documentation_screen.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
@@ -116,6 +117,17 @@ class _HomeScreenState extends State<HomeScreen> {
             title: _getAppBarTitle(),
             actions: [
               IconButton(
+                icon: const Icon(Icons.help_outline),
+                onPressed: () {
+                  Navigator.of(context).push(
+                    MaterialPageRoute(
+                      builder: (_) => const DocumentationScreen(),
+                    ),
+                  );
+                },
+                tooltip: 'Документация',
+              ),
+              IconButton(
                 icon: const Icon(Icons.logout),
                 onPressed: () async {
                   await ApiService().logout();
@@ -149,6 +161,17 @@ class _HomeScreenState extends State<HomeScreen> {
           appBar: AppBar(
             title: _getAppBarTitle(),
             actions: [
+              IconButton(
+                icon: const Icon(Icons.help_outline),
+                onPressed: () {
+                  Navigator.of(context).push(
+                    MaterialPageRoute(
+                      builder: (_) => const DocumentationScreen(),
+                    ),
+                  );
+                },
+                tooltip: 'Документация',
+              ),
               IconButton(
                 icon: const Icon(Icons.logout),
                 onPressed: () async {
@@ -184,6 +207,17 @@ class _HomeScreenState extends State<HomeScreen> {
           appBar: AppBar(
             title: _getAppBarTitle(),
             actions: [
+              IconButton(
+                icon: const Icon(Icons.help_outline),
+                onPressed: () {
+                  Navigator.of(context).push(
+                    MaterialPageRoute(
+                      builder: (_) => const DocumentationScreen(),
+                    ),
+                  );
+                },
+                tooltip: 'Документация',
+              ),
               IconButton(
                 icon: const Icon(Icons.logout),
                 onPressed: () async {

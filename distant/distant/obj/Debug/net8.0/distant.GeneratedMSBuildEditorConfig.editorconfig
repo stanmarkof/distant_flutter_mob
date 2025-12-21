@@ -17,171 +17,171 @@ build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = distant
 build_property.RootNamespace = distant
-build_property.ProjectDir = c:\trmp\kursach\distant\distant\
+build_property.ProjectDir = C:\trmp\kursach\distant\distant\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.RazorLangVersion = 8.0
 build_property.SupportLocalizedComponentNames = 
 build_property.GenerateRazorMetadataSourceChecksumAttributes = 
-build_property.MSBuildProjectDirectory = c:\trmp\kursach\distant\distant
+build_property.MSBuildProjectDirectory = C:\trmp\kursach\distant\distant
 build_property._RazorSourceGeneratorDebug = 
 
-[c:/trmp/kursach/distant/distant/Pages/Error.cshtml]
+[C:/trmp/kursach/distant/distant/Pages/Error.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRXJyb3IuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[c:/trmp/kursach/distant/distant/Pages/Index.cshtml]
+[C:/trmp/kursach/distant/distant/Pages/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[c:/trmp/kursach/distant/distant/Pages/Privacy.cshtml]
+[C:/trmp/kursach/distant/distant/Pages/Privacy.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJpdmFjeS5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[c:/trmp/kursach/distant/distant/Pages/_ViewImports.cshtml]
+[C:/trmp/kursach/distant/distant/Pages/_ViewImports.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[c:/trmp/kursach/distant/distant/Pages/_ViewStart.cshtml]
+[C:/trmp/kursach/distant/distant/Pages/_ViewStart.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdTdGFydC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[c:/trmp/kursach/distant/distant/Views/Account/Edit.cshtml]
+[C:/trmp/kursach/distant/distant/Views/Account/Edit.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxFZGl0LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[c:/trmp/kursach/distant/distant/Views/Account/Login.cshtml]
+[C:/trmp/kursach/distant/distant/Views/Account/Login.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxMb2dpbi5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[c:/trmp/kursach/distant/distant/Views/Account/Profile.cshtml]
+[C:/trmp/kursach/distant/distant/Views/Account/Profile.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxQcm9maWxlLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[c:/trmp/kursach/distant/distant/Views/Account/Register.cshtml]
+[C:/trmp/kursach/distant/distant/Views/Account/Register.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxSZWdpc3Rlci5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[c:/trmp/kursach/distant/distant/Views/Admin/ChangeVerificationCode.cshtml]
+[C:/trmp/kursach/distant/distant/Views/Admin/ChangeVerificationCode.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cQ2hhbmdlVmVyaWZpY2F0aW9uQ29kZS5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[c:/trmp/kursach/distant/distant/Views/Admin/CreateGroup.cshtml]
+[C:/trmp/kursach/distant/distant/Views/Admin/CreateGroup.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cQ3JlYXRlR3JvdXAuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[c:/trmp/kursach/distant/distant/Views/Admin/Function.cshtml]
+[C:/trmp/kursach/distant/distant/Views/Admin/Function.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cRnVuY3Rpb24uY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[c:/trmp/kursach/distant/distant/Views/Admin/ManageUsers.cshtml]
+[C:/trmp/kursach/distant/distant/Views/Admin/ManageUsers.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cTWFuYWdlVXNlcnMuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[c:/trmp/kursach/distant/distant/Views/Admin/ViewFeedbacks.cshtml]
+[C:/trmp/kursach/distant/distant/Views/Admin/ViewFeedbacks.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cVmlld0ZlZWRiYWNrcy5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[c:/trmp/kursach/distant/distant/Views/Feedback/SubmitFeedback.cshtml]
+[C:/trmp/kursach/distant/distant/Views/Feedback/SubmitFeedback.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRmVlZGJhY2tcU3VibWl0RmVlZGJhY2suY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[c:/trmp/kursach/distant/distant/Views/Home/Index.cshtml]
+[C:/trmp/kursach/distant/distant/Views/Home/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[c:/trmp/kursach/distant/distant/Views/Lecturer/AddMaterial.cshtml]
+[C:/trmp/kursach/distant/distant/Views/Lecturer/AddMaterial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGVjdHVyZXJcQWRkTWF0ZXJpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[c:/trmp/kursach/distant/distant/Views/Lecturer/AddQuestion.cshtml]
+[C:/trmp/kursach/distant/distant/Views/Lecturer/AddQuestion.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGVjdHVyZXJcQWRkUXVlc3Rpb24uY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[c:/trmp/kursach/distant/distant/Views/Lecturer/CreateLesson.cshtml]
+[C:/trmp/kursach/distant/distant/Views/Lecturer/CreateLesson.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGVjdHVyZXJcQ3JlYXRlTGVzc29uLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[c:/trmp/kursach/distant/distant/Views/Lecturer/CreateTest.cshtml]
+[C:/trmp/kursach/distant/distant/Views/Lecturer/CreateTest.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGVjdHVyZXJcQ3JlYXRlVGVzdC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[c:/trmp/kursach/distant/distant/Views/Lecturer/EditLesson.cshtml]
+[C:/trmp/kursach/distant/distant/Views/Lecturer/EditLesson.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGVjdHVyZXJcRWRpdExlc3Nvbi5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[c:/trmp/kursach/distant/distant/Views/Lecturer/EditTest.cshtml]
+[C:/trmp/kursach/distant/distant/Views/Lecturer/EditTest.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGVjdHVyZXJcRWRpdFRlc3QuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[c:/trmp/kursach/distant/distant/Views/Lecturer/LessonPage.cshtml]
+[C:/trmp/kursach/distant/distant/Views/Lecturer/LessonPage.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGVjdHVyZXJcTGVzc29uUGFnZS5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[c:/trmp/kursach/distant/distant/Views/Lecturer/Lessons.cshtml]
+[C:/trmp/kursach/distant/distant/Views/Lecturer/Lessons.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGVjdHVyZXJcTGVzc29ucy5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[c:/trmp/kursach/distant/distant/Views/Lecturer/MaterialPage.cshtml]
+[C:/trmp/kursach/distant/distant/Views/Lecturer/MaterialPage.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGVjdHVyZXJcTWF0ZXJpYWxQYWdlLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[c:/trmp/kursach/distant/distant/Views/Lecturer/TestPage.cshtml]
+[C:/trmp/kursach/distant/distant/Views/Lecturer/TestPage.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGVjdHVyZXJcVGVzdFBhZ2UuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[c:/trmp/kursach/distant/distant/Views/Lecturer/TestResults.cshtml]
+[C:/trmp/kursach/distant/distant/Views/Lecturer/TestResults.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGVjdHVyZXJcVGVzdFJlc3VsdHMuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[c:/trmp/kursach/distant/distant/Views/Lecturer/Tests.cshtml]
+[C:/trmp/kursach/distant/distant/Views/Lecturer/Tests.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGVjdHVyZXJcVGVzdHMuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[c:/trmp/kursach/distant/distant/Views/Shared/_ValidationScriptsPartial.cshtml]
+[C:/trmp/kursach/distant/distant/Views/Shared/_ValidationScriptsPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[c:/trmp/kursach/distant/distant/Views/Student/AvailableLessons.cshtml]
+[C:/trmp/kursach/distant/distant/Views/Student/AvailableLessons.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU3R1ZGVudFxBdmFpbGFibGVMZXNzb25zLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[c:/trmp/kursach/distant/distant/Views/Student/LessonPage.cshtml]
+[C:/trmp/kursach/distant/distant/Views/Student/LessonPage.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU3R1ZGVudFxMZXNzb25QYWdlLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[c:/trmp/kursach/distant/distant/Views/Student/MaterialPage.cshtml]
+[C:/trmp/kursach/distant/distant/Views/Student/MaterialPage.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU3R1ZGVudFxNYXRlcmlhbFBhZ2UuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[c:/trmp/kursach/distant/distant/Views/Student/MyResults.cshtml]
+[C:/trmp/kursach/distant/distant/Views/Student/MyResults.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU3R1ZGVudFxNeVJlc3VsdHMuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[c:/trmp/kursach/distant/distant/Views/Student/Result.cshtml]
+[C:/trmp/kursach/distant/distant/Views/Student/Result.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU3R1ZGVudFxSZXN1bHQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[c:/trmp/kursach/distant/distant/Views/Student/TestAlreadyTaken.cshtml]
+[C:/trmp/kursach/distant/distant/Views/Student/TestAlreadyTaken.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU3R1ZGVudFxUZXN0QWxyZWFkeVRha2VuLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[c:/trmp/kursach/distant/distant/Views/Student/TestClosed.cshtml]
+[C:/trmp/kursach/distant/distant/Views/Student/TestClosed.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU3R1ZGVudFxUZXN0Q2xvc2VkLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[c:/trmp/kursach/distant/distant/Views/Student/TestPage.cshtml]
+[C:/trmp/kursach/distant/distant/Views/Student/TestPage.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU3R1ZGVudFxUZXN0UGFnZS5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[c:/trmp/kursach/distant/distant/Views/Student/TestResult.cshtml]
+[C:/trmp/kursach/distant/distant/Views/Student/TestResult.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU3R1ZGVudFxUZXN0UmVzdWx0LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[c:/trmp/kursach/distant/distant/Views/_ViewStart.cshtml]
+[C:/trmp/kursach/distant/distant/Views/_ViewStart.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[c:/trmp/kursach/distant/distant/Views/Shared/_Layout.cshtml]
+[C:/trmp/kursach/distant/distant/Views/Shared/_Layout.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = b-yffv1pj0u3

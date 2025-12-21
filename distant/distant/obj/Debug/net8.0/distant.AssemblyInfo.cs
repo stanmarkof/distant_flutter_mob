@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("distant")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+60aac1f470c5a7029e5a50f8dd7c5810ab459d61")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2b72d69249bd8f4e5f088d10924f7a2dd3fdcad8")]
 [assembly: System.Reflection.AssemblyProductAttribute("distant")]
 [assembly: System.Reflection.AssemblyTitleAttribute("distant")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
