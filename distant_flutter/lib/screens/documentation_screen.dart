@@ -16,7 +16,7 @@ class _DocumentationScreenState extends State<DocumentationScreen> {
   // URL документации (замените на ваш GitHub Pages URL после публикации)
   // Для локального тестирования можно использовать: http://localhost:3000
   // Для GitHub Pages: https://yourusername.github.io/repository-name/
-  static const String documentationUrl = 'https://yourusername.github.io/distant_flutter/';
+  static const String documentationUrl = 'https://stanmarkof.github.io/distant_flutter_mob/#/';
 
   @override
   void initState() {
